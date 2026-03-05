@@ -1,0 +1,13 @@
+.flex-container {
+    display: flex;
+}
+
+#logo {
+    width: 100px;
+    height: 100px;
+}
+
+ul li {
+    list-style-type: none;
+    margin: 0 10px;
+}
