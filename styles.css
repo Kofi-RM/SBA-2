@@ -1,5 +1,12 @@
 .flex-container {
     display: flex;
+    margin: 10px 0px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
 }
 
 #logo {
@@ -7,7 +14,33 @@
     height: 100px;
 }
 
+#hero {
+    display: block;
+    width:80%;
+    margin: auto auto;
+}
+
 ul li {
     list-style-type: none;
     margin: 0 10px;
+    
+}
+
+
+@media (max-width: 600px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+input {
+
+    padding: 5px;
+    margin: 15px 0;
+    box-sizing: border-box;
+}
+
+textarea {
+   position: relative;
+   top: 10px;
 }
