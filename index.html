@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header class = "flex-container">
+    <header ">
        <img id = "logo"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR78J84EbOpCXilt_EFr0Z5kCLNXKg2-9SNow&s" >
     <nav >
         <ul class = "flex-container">
@@ -21,32 +21,43 @@
     <main>
         <section id="home">
      <img id = "hero" src="https://img.freepik.com/free-vector/gradient-cyber-futuristic-background_23-2149117429.jpg?semt=ais_hybrid&w=740&q=80" alt="Purple background with streaking bolts of light">
-            <h1>Welcome to Accesible Co</h1>
-            <p>Your one-stop solution for accessible products and services.</p>
-     
+            <h1 id = "hero-header">Welcome to Accesible Co</h1>
+            <p id ="hero-description">Your one-stop solution for accessible products and services.</p>
+            <button aria-label = "Explore Options" id ="explore-button">Explore Options</button>
         </section>
 <div class ="grid-container">
         <section id="about">
  
             <h2>About Us</h2>
             <p>At Accesible Design Co, we are dedicated to providing high-quality products and services that cater to the needs of individuals with disabilities. Our mission is to create an inclusive environment where everyone can access the tools they need to thrive.</p>
+            <p>We offer a wide range of products, including assistive technologies, adaptive furniture, and accessible home modifications. Our team of experts is committed to helping you find the perfect solutions to enhance your daily life.</p>
         </section>
 
         <section id="contact">
             <h2>Contact Us</h2>
             <p>If you have any questions or would like to learn more about our products and services, please feel free to reach out to us:</p>
             <label for="name">Name:</label>
-            <input type="text" id="name" name="name" placeholder="Your Name">
+            <input required aria-invalid="false" type="text" id="name" name="name" placeholder="Your Name">
             <br>
             <label for="email">Email:</label>
-            <input type="email" id="email" name="email" placeholder="you@example.com">
+            <input required aria-invalid="false" type="email" id="email" name="email" placeholder="you@example.com">
             <br>
             <label for="message">Message:</label>
-            <textarea id="message" name="message" placeholder="Your message here..."></textarea>
+            <textarea required   aria-invalid="false" id="message" name="message" placeholder="Your message here..."></textarea>
             <br>
-            <button type="submit">Send</button>
+            
+            <button aria-label = "Send Contact Form" id = "contact-button" type="submit">Send</button>
         </section>      
         </div>
     </main>
 </body>
+<footer>
+    <hr>
+    <p id = "copyright">&copy; 2026 Accesible Design Co. All rights reserved.</p>
+    <ul aria-label="Social Media Links" class = "flex-container">
+            <li><a href="#facebook">Facebook</a></li>
+            <li><a href="#twitter">Twitter</a></li>
+            <li><a href="#instagram">Instagram</a></li>
+        </ul>
+</footer>
 </html>
