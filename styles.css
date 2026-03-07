@@ -24,8 +24,8 @@ img {
     text-align: center;
 }
 #logo {
-    width: 100px;
-    height: 100px;
+    width: 80px;
+    height: 80px;
     margin: 5px 20px;
     border-radius: 20%;
     position: absolute;
@@ -44,6 +44,9 @@ img {
     object-position: center;
 }
 
+.hero-text {
+z-index: 2;
+}
 #explore-button {
     display: block;
     padding: 10px 20px;
@@ -73,7 +76,7 @@ img {
     border-radius: 5px;
     cursor: pointer;
     position: relative;
-    left: 300px;
+    left: 230px;
    top: 25px;;
 }
 #hero-header {
@@ -94,12 +97,18 @@ img {
     bottom: 400px;
 }
 
-#about, #contact, #services {
+#contact, #services {
     padding: 20px;
     text-align: center;
 }
 
+#about {
+    text-align: center;
+}
 
+#home {
+    margin-bottom: -100px;
+}
 ul li {
     list-style-type: none;
     margin: 0 10px;
@@ -186,8 +195,8 @@ hr {
     }
 
     #logo {
-        width: 60px;
-        height: 60px;
+        width: 50px;
+        height: 50px;
     }
 
      input, textarea {
@@ -211,6 +220,9 @@ hr {
 }
 
 @media (max-width: 400px) {
+    body {
+        width:100%;
+    }
     #hero-header {
         font-size: 24px;
     }
