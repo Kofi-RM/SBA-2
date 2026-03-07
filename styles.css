@@ -5,7 +5,9 @@ body {
     background-color: rgb(53, 53, 53);
     color:white;
 }
-
+img {
+    border-radius: 10px;
+}
 .flex-container { 
 
     display: flex;
@@ -14,10 +16,13 @@ body {
 }
 .grid-container {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 20px;
 }
 
+.grid-item {
+    text-align: center;
+}
 #logo {
     width: 100px;
     height: 100px;
@@ -40,6 +45,7 @@ body {
 }
 
 #explore-button {
+    display: block;
     padding: 10px 20px;
     font-size: 16px;
     background-color: #ccd633;
@@ -58,6 +64,7 @@ body {
 }
 
 #contact-button {
+    display: block;
     padding: 10px 20px;
     font-size: 16px;
     background-color: #ccd633;
@@ -66,8 +73,8 @@ body {
     border-radius: 5px;
     cursor: pointer;
     position: relative;
-    left: 100px;
-    top:20px;
+    left: 300px;
+   top: 25px;;
 }
 #hero-header {
     text-align: center;
@@ -87,9 +94,12 @@ body {
     bottom: 400px;
 }
 
-#about, #contact {
+#about, #contact, #services {
     padding: 20px;
+    text-align: center;
 }
+
+
 ul li {
     list-style-type: none;
     margin: 0 10px;
@@ -105,50 +115,40 @@ li a {
 li a:hover {
     color: #ccd633;
 }
-@media (max-width: 600px) {
-    .grid-container {
-        grid-template-columns: 1fr;
-    }
 
-    #hero-header {
-        font-size: 28px;
-    }
-
-    #hero-description {
-        font-size: 12px;
-        font-weight: bold;
-    }
-
-    #logo {
-        width: 60px;
-        height: 60px;
-    }
+form input, form textarea {
+    display: block;
 }
 
-@media (max-width: 400px) {
-    #hero-header {
-        font-size: 24px;
-    }
-
-    #hero-description {
-        font-size: 10px;
-    }
-
-    #logo {
-        width: 50px;
-        height: 50px;
-    }
+div.form {
+    display: block;
+    width: 50%;
+    margin: auto;
 }
+
+#contact p, #about p, #services p {
+    max-width: 400px;
+    margin: 10px auto;
+    padding:15px;
+}
+
 input {
-
+    display:inline-block;
     padding: 5px;
-    margin: 15px 0;
+    margin: 15px 0px 0px 0px;
     box-sizing: border-box;
+    border-radius: 5px;
+    width:180px;
 }
 
+label {
+    margin-right:15px;
+    padding: 10px;
+}
 textarea {
    position: relative;
    top: 10px;
+   border-radius:5px;
 }
 
 input:invalid, textarea:invalid {
@@ -167,4 +167,80 @@ hr {
    margin-top:20px;
     line-height: 1.5;
     color:white;
+}
+
+
+
+@media (max-width: 760px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    #hero-header {
+        font-size: 28px;
+    }
+
+    #hero-description {
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    #logo {
+        width: 60px;
+        height: 60px;
+    }
+
+     input, textarea {
+         width: 100%;
+        display: block;
+    }
+    
+    
+    label {
+        display: block;
+        margin-top: 10px;
+    }
+
+    #contact-button {
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+        top:30px;
+    }
+    
+}
+
+@media (max-width: 400px) {
+    #hero-header {
+        font-size: 24px;
+    }
+
+    #hero-description {
+        font-size: 10px;
+    }
+
+    #logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    input, textarea {
+         width: 100%;
+        display: block;
+        margin-top:10px;
+    }
+
+    label {
+        display: block;
+        margin-top: 10px;
+    }
+
+    
+    #contact-button {
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+        top:30px;
+    }
+    
 }
